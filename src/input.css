@@ -1,1 +1,114 @@
 @import "tailwindcss";
+
+
+.p1{
+    @apply md:text-lg lg:text-xl xl:text-2xl text-center mt-5 text-white font-serif font-light text-sm leading-8
+}
+
+.h1{
+    @apply md:text-3xl lg:text-4xl xl:text-5xl text-center font-bold text-blue-400 text-2xl
+}
+
+.p2{
+    @apply md:text-lg lg:text-xl xl:text-2xl text-center italic text-blue-200 tracking-wide
+}
+
+.p3{
+    @apply md:text-lg lg:text-xl xl:text-2xl text-center text-white mt-5 font-light indent-10 italic tracking-widest
+}
+
+.h2{
+    @apply md:text-3xl lg:text-4xl xl:text-5xl text-center font-bold text-blue-400 text-2xl
+}
+
+.p4{
+    @apply md:text-lg lg:text-xl xl:text-2xl font-bold text-blue-200  text-center
+}
+
+.span1{
+    @apply text-white font-normal italic
+}
+
+.p5{
+    @apply md:text-lg lg:text-xl xl:text-2xl font-bold text-blue-200 text-center
+}
+.span2{
+    @apply text-white font-normal italic
+}
+
+.p6{
+    @apply md:text-lg lg:text-xl xl:text-2xl font-bold text-blue-200 text-center 
+}
+
+.span3{
+    @apply text-white font-normal italic
+}
+
+.span4{
+    @apply text-white font-normal italic
+}
+
+.span5{
+    @apply underline decoration-blue-400 decoration-2
+}
+
+.span6{
+    @apply underline decoration-blue-400 decoration-2
+}
+
+.h3{
+    @apply md:text-3xl lg:text-4xl xl:text-5xl font-medium text-blue-400 mb-7 text-center text-shadow-2xs
+}
+
+.arct1{
+    @apply grid grid-cols-1 gap-4 sm:grid-cols-1 md:grid-cols-3 lg:grid-cols-4 m-15
+}
+
+.dv1{
+    @apply md:text-lg lg:text-xl xl:text-2xl bg-slate-400 hover:bg-slate-800 text-center font-semibold text-white p-3.5 shadow-xl/30 mt-5 rounded-lg drop-shadow-lg
+}
+
+.dv2{
+    @apply md:text-lg lg:text-xl xl:text-2xl bg-slate-400 hover:bg-slate-800 text-center font-semibold text-white p-3.5 shadow-xl/30 mt-5 rounded-lg drop-shadow-lg
+}
+
+.dv3{
+    @apply md:text-lg lg:text-xl xl:text-2xl bg-slate-400 hover:bg-slate-800 text-center font-semibold text-white p-3.5 shadow-xl/30 mt-5 rounded-lg drop-shadow-lg
+}
+
+.dv4{
+    @apply md:text-lg lg:text-xl xl:text-2xl bg-slate-400 hover:bg-slate-800 text-center font-semibold text-white p-3.5 shadow-xl/30 mt-5 rounded-lg drop-shadow-lg
+}
+
+.dv5{
+    @apply md:text-lg lg:text-xl xl:text-2xl bg-slate-400 hover:bg-slate-800 text-center font-semibold text-white p-3.5 shadow-xl/30 mt-5 rounded-lg drop-shadow-lg
+}
+
+.dv6{
+    @apply md:text-lg lg:text-xl xl:text-2xl bg-slate-400 hover:bg-slate-800 text-center font-semibold text-white p-3.5 shadow-xl/30 mt-5 rounded-lg drop-shadow-lg
+}
+
+.dv7{
+    @apply md:text-lg lg:text-xl xl:text-2xl bg-slate-400 hover:bg-slate-800 text-center font-semibold text-white p-3.5 shadow-xl/30 mt-5 rounded-lg drop-shadow-lg
+}
+
+.dv8{
+    @apply md:text-lg lg:text-xl xl:text-2xl bg-slate-400 hover:bg-slate-800 text-center font-semibold text-white p-3.5 shadow-xl/30 mt-5 rounded-lg drop-shadow-lg
+}
+
+.dv9{
+    @apply md:text-lg lg:text-xl xl:text-2xl bg-slate-400 hover:bg-slate-800 text-center font-semibold text-white p-3.5 shadow-xl/30 mt-5 rounded-lg drop-shadow-lg
+}
+
+.dv10{
+    @apply md:text-lg lg:text-xl xl:text-2xl bg-slate-400 hover:bg-slate-800 text-center font-semibold text-white p-3.5 shadow-xl/30 mt-5 rounded-lg drop-shadow-lg
+}
+
+.dv11{
+    @apply md:text-lg lg:text-xl xl:text-2xl bg-slate-400 hover:bg-slate-800 text-center font-semibold text-white p-3.5 shadow-xl/30 mt-5 rounded-lg drop-shadow-lg
+}
+
+.dv12{
+    @apply md:text-lg lg:text-xl xl:text-2xl bg-slate-400 hover:bg-slate-800 text-center font-semibold text-white p-3.5 shadow-xl/30 mt-5 rounded-lg drop-shadow-lg
+}
+
